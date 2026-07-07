@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import type { Meme } from '../data/memes';
 import { getMemeShout } from '../data/memes';
 import { useI18n } from '../i18n/I18nContext';
+import { ClipShareButton } from './ClipShareButton';
 
 interface MemeBurstProps {
   meme: Meme | null;
@@ -34,6 +35,7 @@ export function MemeBurst({ meme, onDone }: MemeBurstProps) {
         <span className="meme-burst__emoji">{meme.emoji}</span>
         <p className="meme-burst__shout">{shout}</p>
         <span className="meme-burst__source">— {meme.source}</span>
+        <ClipShareButton text={shout} announcerName={meme.source} />
       </div>
     </div>
   );

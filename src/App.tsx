@@ -136,6 +136,10 @@ export default function App() {
         <aside className="sidebar">
           <YellowJerseyCard currentStage={currentStage?.number ?? 4} />
           <MemeRail onMemeClick={handleMemeClick} />
+          <section className="clip-studio-panel">
+            <h3>✂️ Clip &amp; Share</h3>
+            <div id="clip-library" className="clip-library" />
+          </section>
           <CityTracker today={TODAY} />
           <GCStandings />
           <StageTimeline
