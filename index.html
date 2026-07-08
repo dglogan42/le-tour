@@ -3,10 +3,20 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='45' fill='%23FFD700'/></svg>" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="description" content="Le Tour city tracker — Follow the yellow jersey through every stage town of the 2026 Tour de France" />
     <title>Le Tour · Follow the Yellow</title>
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+      <meta name="theme-color" content="#ffd200" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Le Tour" />
+    <meta name="application-name" content="Le Tour" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="icons/icon-180.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
+      <link rel="stylesheet" href="pwa-install.css" />
   </head>
   <body>
     <div id="root"></div>
@@ -14,5 +24,18 @@
     <script src="/clip-studio/clip-studio.js"></script>
     <script src="/clip-init.js"></script>
     <script type="module" src="/src/main.tsx"></script>
+  
+    <div class="install-prompt" id="installPrompt" hidden role="dialog" aria-label="Install app">
+      <div class="install-prompt__body">
+        <strong>Install this app</strong>
+        <p data-install-text>Add to your home screen for offline use on any device.</p>
+      </div>
+      <div class="install-prompt__actions">
+        <button type="button" data-install hidden>Install</button>
+        <button type="button" data-dismiss>Not now</button>
+      </div>
+    </div>
+
+      <script type="module" src="install.js"></script>
   </body>
 </html>

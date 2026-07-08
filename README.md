@@ -102,3 +102,23 @@ MIT — see [LICENSE](LICENSE).
 - Route and stage data based on the [official 2026 Tour de France route](https://www.letour.fr/en/overall-route)
 - Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors
 - ALLONS-Y! belongs to the BBC / Doctor Who — used here with maximum enthusiasm and zero commercial intent
+
+## Multi-platform (web · iOS · Android · Windows · Mac · Linux)
+
+This app is a **Progressive Web App (PWA)** — installable from the browser on phones and desktops.
+
+| Platform | How |
+|----------|-----|
+| **Web** | Any modern browser |
+| **iOS** | Safari → Share → **Add to Home Screen** |
+| **Android** | Chrome → **Install app** / Add to Home screen |
+| **Windows / Mac / Linux** | Chrome or Edge → Install from address bar |
+
+```bash
+npm start
+# → http://localhost:3474
+# Use the Network URL on a phone (same Wi‑Fi)
+```
+
+Serve over **HTTPS** (or localhost) for install + offline. Core files are cached by `sw.js`.
+

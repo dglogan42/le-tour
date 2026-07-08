@@ -2,7 +2,7 @@
   "name": "le-tour",
   "private": true,
   "version": "0.0.0",
-  "description": "Tour de France city tracker — follow the maillot jaune with OpenStreetMap and French flair",
+  "description": "Tour de France city tracker \u2014 follow the maillot jaune with OpenStreetMap and French flair",
   "license": "MIT",
   "type": "module",
   "scripts": {
